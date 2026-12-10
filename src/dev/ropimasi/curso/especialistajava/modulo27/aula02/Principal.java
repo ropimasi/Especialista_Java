@@ -1,0 +1,26 @@
+package dev.ropimasi.curso.especialistajava.modulo27.aula02;
+
+import dev.ropimasi.curso.especialistajava.modulo27.aula02.estoque.CadastroProduto;
+import dev.ropimasi.curso.especialistajava.modulo27.aula02.estoque.Produto;
+
+import java.util.List;
+import java.util.stream.Stream;
+
+public class Principal {
+
+    public static void main(String[] args) {
+        var cadastroProduto = new CadastroProduto();
+        List<Produto> produtos = cadastroProduto.obterTodos();
+
+        Stream<Produto> stream = produtos.stream();
+
+        Stream<Produto> streamComEstoque = stream
+        		.filter(Produto::temEstoque);
+        
+        Stream<Produto> streamComEstoqueInativo = stream
+        		.filter(Produto::isInativo);
+        
+        
+    }
+
+}
