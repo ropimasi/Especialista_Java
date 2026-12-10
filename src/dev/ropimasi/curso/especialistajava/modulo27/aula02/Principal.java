@@ -17,7 +17,7 @@ public class Principal {
         Stream<Produto> streamComEstoque = stream
         		.filter(Produto::temEstoque);
         
-        Stream<Produto> streamComEstoqueInativo = stream
+        Stream<Produto> streamComEstoqueInativo = streamComEstoque
         		.filter(Produto::isInativo);
         
         
