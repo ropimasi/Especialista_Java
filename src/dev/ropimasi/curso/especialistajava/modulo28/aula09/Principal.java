@@ -12,8 +12,6 @@ public class Principal {
 
 	public static void main(String[] args) throws IOException {
 		
-		// Byte-oriented stream, ler arquivo.
-		
 		File arquivoOrigem = new File("docs/contrato.txt");
 				
 		try (InputStream is = new FileInputStream(arquivoOrigem)) {
